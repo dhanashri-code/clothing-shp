@@ -1,0 +1,40 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f4f6f9;
+}
+
+h2.mb-4 {
+  color: #343a40;
+  font-weight: 600;
+  background: linear-gradient(135deg, #acedb4, #2575fc);
+  color: white;
+  padding: 15px 20px;
+  border-radius: 8px;
+  display: inline-block;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.card {
+  border-radius: 10px;
+  transition: transform 0.3s ease-in-out;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card-title {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.table th {
+  background: #343a40;
+  color: white;
+}
+
+.table td, .table th {
+  vertical-align: middle;
+}
+
+

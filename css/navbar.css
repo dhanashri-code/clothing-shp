@@ -1,0 +1,61 @@
+/* Modern Gradient Navbar */
+body {
+  padding-top: 10px; /* adjust based on navbar height */
+}
+
+.custom-navbar {
+  background: linear-gradient(135deg, #4e1ac8, #9b43d6, #4361ee);
+  padding: 1rem 1rem;
+  border-bottom: 3px solid #4cc9f0;
+}
+
+.custom-navbar .navbar-brand {
+  font-size: 1.6rem;
+  color: #fff !important;
+  letter-spacing: 1px;
+  font-weight: 600;
+  transition: 0.3s ease-in-out;
+}
+
+.custom-navbar .nav-link {
+  color: #ffffffcc;
+  font-size: 20px;
+  font-weight: 500;
+  padding: 10px 16px;
+  transition: all 0.3s ease-in-out;
+}
+
+.custom-navbar .nav-link:hover,
+.custom-navbar .nav-link.active {
+  color: #fff;
+  background-color: rgba(255, 255, 255, 0.15);
+  border-radius: 6px;
+  transform: translateY(-1px);
+}
+
+.custom-navbar .dropdown-menu {
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.custom-navbar .dropdown-item {
+  color: #333;
+  transition: background 0.3s;
+}
+
+.custom-navbar .dropdown-item:hover {
+  background-color: #dbeafe;
+  color: #1e3a8a;
+}
+
+/* Toggler icon white */
+.navbar-toggler-icon {
+  filter: brightness(10);
+}
+
+.custom-navbar.sticky-top {
+  z-index: 1030; /* higher than modals or content */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
